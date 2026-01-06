@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faculty Dashboard - Anand International College of Engineering</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="faculty_dashboard.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Attendance Portal - Faculty</h1>
+        <p>Anand International College of Engineering, Jaipur</p>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="faculty_dashboard.html" class="active">Dashboard</a></li>
+            <li><a href="#">Mark Attendance</a></li>
+            <li><a href="#">View Attendance Records</a></li>
+            <li><a href="index.html">Logout</a></li>
+        </ul>
+    </nav>
+    <div class="container">
+        <main>
+            <h2>Mark Attendance</h2>
+            <div class="filter-options">
+                <label for="year">Year:</label>
+                <select id="year">
+                    <option value="1">1st Year</option>
+                    <option value="2">2nd Year</option>
+                    <option value="3">3rd Year</option>
+                    <option value="4">4th Year</option>
+                </select>
+                <label for="section">Section:</label>
+                <select id="section">
+                    <option value="a">A</option>
+                    <option value="b">B</option>
+                    <option value="c">C</option>
+                    <option value="d">D</option>
+                </select>
+                <label for="subject">Subject:</label>
+                <select id="subject">
+                    <option value="sub1">Subject 1</option>
+                    <option value="sub2">Subject 2</option>
+                </select>
+                <button>Filter</button>
+            </div>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Roll Number</th>
+                        <th>Student Name</th>
+                        <th>Present</th>
+                        <th>Absent</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>101</td>
+                        <td>Student A</td>
+                        <td><input type="radio" name="student_101" value="present" checked></td>
+                        <td><input type="radio" name="student_101" value="absent"></td>
+                    </tr>
+                    <tr>
+                        <td>102</td>
+                        <td>Student B</td>
+                        <td><input type="radio" name="student_102" value="present"></td>
+                        <td><input type="radio" name="student_102" value="absent" checked></td>
+                    </tr>
+                    </tbody>
+            </table>
+            <button class="submit-attendance">Submit Attendance</button>
+        </main>
+    </div>
+    <footer>
+        <p>&copy; 2025 Anand International College of Engineering</p>
+    </footer>
+</body>
+</html>
